@@ -23,7 +23,7 @@ i like building all kinds of projects, from small scripts and tools to bigger ap
 
 ## languages
 
-`c` `python` `javascript` `typescript` `html` `css`
+`c` `python` `javascript` `typescript` `c++` 
 
 ## github
 
