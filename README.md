@@ -7,7 +7,7 @@
 
 just a developer who likes coding, making stuff and breaking things lol.
 
-i mainly work with **c, python and javascript**, but i also use typescript, html and css.
+i mainly work with **c, python and javascript**, but i also use typescript, c++.
 
 i like building all kinds of projects, from small scripts and tools to bigger apps and random experiments.
 
